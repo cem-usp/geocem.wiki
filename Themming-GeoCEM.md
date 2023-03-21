@@ -9,7 +9,6 @@ write the password
    cd /opt/geonode_custom/geocem/
 ```
 
-
 Step 2. Copy the file edited into the container of django4geocem:
 For example, to copy the file of CSS style
 ```bash
@@ -24,23 +23,14 @@ For example, to copy an image into static directory:
    docker cp "geocem/static/img/logo.png" django4geocem:"/usr/src/geocem/geocem/static/img/"
 ```
 
-
-
-
-
-
-Step 3. Set up a free account on github or bitbucket and make a copy of the repo there.
-
-### Criar um tag
+Step 2. Just for statics (css, images) files 
+Get into the bash
 ```bash
-git tag -a v0.1 -m "Versão do GeoCEM com estilo básico"
+   docker exec -it django4geocem /bin/bas
 ```
-### Listar tags
+update statics files in the bash
 ```bash
-git tag
+   python manage.py collectstatic
 ```
-### Entrar no tag
-```bash
-git checkout v0.1 
-```
+
 
