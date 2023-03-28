@@ -26,7 +26,7 @@ For example, to copy an image into static directory:
 Step 2. Just for statics (css, images) files 
 Get into the bash
 ```bash
-   docker exec -it django4geocem /bin/bas
+   docker exec -it django4geocem /bin/bash
 ```
 update statics files in the bash
 ```bash
